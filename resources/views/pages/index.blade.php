@@ -410,7 +410,7 @@
                 <div class="col-md-4">
                     <div class="testimony">
                         <blockquote>
-                            &ldquo;Goat TFT đã đến rồi đây!!!. Một đêm nghỉ dưỡng ở đây khá là ok nhưng vẫn có 1 số chỗ vẫn làm tôi chưa hài lòng, cần thêm và cải thiện 1 số dịch vụ !&rdquo;
+                            &ldquo;Goat TFT đã đến rồi đây!!!. Một đêm nghỉ dưỡng ở đây khá là ok nhưng vẫn có vài điểm làm tôi chưa hài lòng, cần thêm và cải thiện 1 số dịch vụ !&rdquo;
                         </blockquote>
                         <p class="author"><cite>Anh Ngọc</cite></p>
                     </div>
@@ -426,7 +426,7 @@
                 <div class="col-md-4">
                     <div class="testimony">
                         <blockquote>
-                            &ldquo;Thật sự là một trải nghiệm chạm đáy trong sự nghiệp đi review tính bằng tiền đô của tôi. Với tầm ảnh hưởng hơn 2 triệu followers và tiêu chuẩn chỉ ở resort 6 sao quốc tế, việc tôi hạ mình ghé qua cái homestay này vốn đã là một đặc ân truyền thông miễn phí cho chỗ các bạn rồi. Vậy mà bước vào căn Bungalow nhìn chẳng khác gì cái nhà kho ghép gỗ tạm bợ, ánh sáng thì tù mù làm hỏng hết góc mặt thần thánh của tôi khi lên hình, Wi-Fi thì chậm như rùa không tải nổi một phiên livestream 4K. Nhân viên thì ngơ ngác không nhận ra tôi là ai để sắp xếp đón tiếp VIP. Khuyên thật các bạn fan của tôi đừng phí tiền vào đây kẻo tụt đẳng cấp, tôi thà đặt vé bay thẳng sang châu Âu còn hơn ở lại thêm một phút nào! &rdquo;
+                            &ldquo;Thật sự là một trải nghiệm chạm đáy trong sự nghiệp đi review tính bằng tiền đô của tôi. Với tầm ảnh hưởng hơn 2 triệu followers và tiêu chuẩn chỉ ở resort 6 sao quốc tế, việc tôi hạ mình ghé qua cái homestay này vốn đã là một đặc ân truyền thông miễn phí cho chỗ các bạn rồi. Vậy mà bước vào căn Bungalow nhìn chẳng khác gì cái nhà kho ghép gỗ tạm bợ, ánh sáng thì tù mù làm hỏng hết mắt của tôi, Wi-Fi thì chậm như rùa không tải nổi một phiên livestream 4K. Nhân viên thì ngơ ngác không nhận ra tôi là ai để sắp xếp đón tiếp VIP. Khuyên thật các bạn fan của tôi đừng phí tiền vào đây kẻo tụt đẳng cấp, tôi thà đặt vé bay thẳng sang châu Âu còn hơn ở lại thêm một phút nào! &rdquo;
                         </blockquote>
                         <p class="author"><cite>Anh Hoàng Thái Lê</cite></p>
                     </div>

@@ -10,7 +10,7 @@
         html,
         body,
         .wrapper {
-            background: #f7f7f7;
+            background: #2e6b4e;
         }
 
         .steps {
@@ -387,7 +387,7 @@
         </div>
 
         <div class="panel panel-info">
-            <div class="panel-heading" style="color: white; background: #db4118;">
+            <div class="panel-heading" style="color: white; background: #2e6b4e;">
                 Ngày check in, check out:
             </div>
             <div class="panel-body">
@@ -401,7 +401,7 @@
                 </div>
                 <div class="form-group">
                     <div class="col-xs-12">
-                        <strong>Check in: </strong>
+                        <strong>Check out: </strong>
                         @if (Session::has('end') != null)
                             {{ Session::get('end') }}
                         @endif
@@ -417,7 +417,7 @@
                 <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 col-md-push-6 col-sm-push-6">
                     <!--REVIEW ORDER-->
                     <div class="panel panel-info">
-                        <div class="panel-heading" style="color: white; background: #db4118;">
+                        <div class="panel-heading" style="color: white; background: #2e6b4e;">
                             Chi tiết đặt phòng <div class="pull-right"><small><a class="afix-1"
                                         href="{{ route('mybooking') }}">Quay lại trang đặt
                                         phòng</a></small>
@@ -480,7 +480,7 @@
                 <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 col-md-pull-6 col-sm-pull-6">
                     <!--SHIPPING METHOD-->
                     <div class="panel panel-info">
-                        <div class="panel-heading" style="color: white; background: #db4118;">Thông tin khách hàng</div>
+                        <div class="panel-heading" style="color: white; background: #2e6b4e;">Thông tin khách hàng</div>
                         @if (count($errors) > 0)
                             <div class="alert alert-danger">
                                 <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span
@@ -540,7 +540,7 @@
                             <div class="form-group">
                                 <div class="col-md-6 col-sm-6 col-xs-12">
                                     <button type="submit" class="btn btn-primary btn-submit-fix"
-                                        style="background: #db4118">Đặt phòng </button>
+                                        style="background: #2e6b4e">Đặt phòng </button>
                                 </div>
                             </div>
                         </div>
