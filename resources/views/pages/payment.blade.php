@@ -531,9 +531,8 @@
                                     <label for="thanhtoan">Phương thức thanh toán:</label>
                                     <br>
                                     <select name="thanhtoan" id="thanhtoan">
-                                        <option value="" disabled selected>Chọn phương thức</option>
-                                        <option value="bank">Thẻ ngân hàng</option>
-                                        <option value="visa">Thẻ visa</option>
+                                        <option value="">Chọn phương thức</option>
+                                        <option value="Thanh toán QR Code">Thanh toán QR Code (Ngân hàng VIB)</option>
                                     </select>
                                 </div>
                             </div>
@@ -552,6 +551,112 @@
 
         </div>
     </div>
+  
+<div id="qr-inline-box" style="display:none; margin-top:15px; padding:15px; background:#1e1e1e; border:1px solid #2e6b4e; border-radius:8px; text-align:center;">
+    <p style="color:#4ade80; font-weight:bold; margin-bottom:8px;">Quét mã VietQR để thanh toán</p>
+    <img src="{{ url('upload/page/qr-vib.jpg') }}" alt="QR VIB" style="width:200px; max-width:100%; border-radius:8px; background:#fff; padding:6px;">
+    <p style="color:#fff; margin:10px 0 4px;">Chủ TK: <strong>NGUYỄN ANH NGỌC</strong></p>
+    <p style="color:#ccc; margin:0 0 6px;">Ngân hàng: <strong>VIB</strong> — STK: <strong>378760941</strong></p>
+    <p style="color:#facc15; font-size:16px; margin:0;">Số tiền: <strong class="qr-dynamic-amount">0 VNĐ</strong></p>
+</div>
+
+<div id="qr-confirm-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.8); z-index:9999; align-items:center; justify-content:center; padding:16px;">
+    <div style="background:#181818; border:2px solid #2e6b4e; border-radius:12px; max-width:420px; width:100%; padding:24px; text-align:center; color:#fff; box-shadow:0 10px 30px rgba(0,0,0,0.6);">
+        <h3 style="color:#4ade80; margin-top:0; margin-bottom:10px;">THANH TOÁN ĐẶT PHÒNG</h3>
+        <p style="color:#d1d5db; font-size:14px; margin-bottom:14px;">Vui lòng quét mã QR bên dưới để hoàn tất đặt phòng tại <strong>Dookki Homestay</strong></p>
+        
+        <div style="background:#fff; display:inline-block; padding:10px; border-radius:10px; margin-bottom:14px;">
+            <img src="{{ url('upload/page/qr-vib.jpg') }}" alt="QR Thanh Toán VIB" style="width:230px; height:auto; display:block;">
+        </div>
+
+        <div style="background:#242424; padding:12px; border-radius:8px; margin-bottom:16px; text-align:left; font-size:14px; line-height:1.7;">
+            <div>Ngân hàng: <strong style="color:#fff;">VIB (VietQR)</strong></div>
+            <div>Chủ tài khoản: <strong style="color:#fff;">NGUYỄN ANH NGỌC</strong></div>
+            <div>Số tài khoản: <strong style="color:#fff;">378760941</strong></div>
+            <div>Số tiền thanh toán: <strong class="qr-dynamic-amount" style="color:#facc15; font-size:17px;">0 VNĐ</strong></div>
+            <div>Nội dung CK: <strong id="qr-transfer-note" style="color:#4ade80;">Dat phong Dookki Homestay</strong></div>
+        </div>
+
+        <div style="display:flex; gap:10px; justify-content:center;">
+            <button type="button" id="btn-close-qr" style="padding:10px 18px; border:1px solid #555; background:#2a2a2a; color:#fff; border-radius:6px; cursor:pointer;">Quay lại</button>
+            <button type="button" id="btn-submit-qr" style="padding:10px 18px; border:none; background:#2e6b4e; color:#fff; font-weight:bold; border-radius:6px; cursor:pointer;">Tôi đã chuyển khoản</button>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.querySelector('form.form-horizontal');
+    if (!form) return;
+
+    const paymentSelect = form.querySelector('select');
+    const inlineBox = document.getElementById('qr-inline-box');
+    const modal = document.getElementById('qr-confirm-modal');
+    const btnClose = document.getElementById('btn-close-qr');
+    const btnSubmit = document.getElementById('btn-submit-qr');
+    let isConfirmed = false;
+
+    if (paymentSelect && inlineBox) {
+        paymentSelect.parentNode.appendChild(inlineBox);
+    }
+
+    function getTotalAmount() {
+        const allElements = document.querySelectorAll('div, p, span, td, th, h4, h5, strong');
+        for (let el of allElements) {
+            if (el.children.length === 0 && el.textContent.trim().includes('Tổng số tiền')) {
+                const container = el.parentElement;
+                const match = container ? container.textContent.match(/[\d.,]+\s*VNĐ/i) : null;
+                if (match) return match[0];
+            }
+        }
+        const fallback = document.body.innerText.match(/Tổng số tiền[\s\S]{0,60}?([\d.,]+\s*VNĐ)/i);
+        return fallback ? fallback[1] : 'Theo đơn đặt phòng';
+    }
+
+    function updateQrInfo() {
+        const amount = getTotalAmount();
+        document.querySelectorAll('.qr-dynamic-amount').forEach(el => el.textContent = amount);
+
+        const nameInput = form.querySelector('input[type="text"]');
+        const phoneInput = form.querySelector('input[type="tel"], input[name*="phone"], input[name*="sdt"]');
+        const guestName = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'Khach';
+        const guestPhone = phoneInput && phoneInput.value.trim() ? ' - ' + phoneInput.value.trim() : '';
+        document.getElementById('qr-transfer-note').textContent = guestName + guestPhone + ' dat phong';
+    }
+
+    if (paymentSelect) {
+        paymentSelect.addEventListener('change', function () {
+            updateQrInfo();
+            inlineBox.style.display = this.value ? 'block' : 'none';
+        });
+    }
+
+    form.addEventListener('submit', function (e) {
+        if (paymentSelect && !paymentSelect.value) {
+            e.preventDefault();
+            alert('Vui lòng chọn phương thức thanh toán QR Code!');
+            paymentSelect.focus();
+            return;
+        }
+
+        if (!isConfirmed) {
+            e.preventDefault();
+            updateQrInfo();
+            modal.style.display = 'flex';
+        }
+    });
+
+    btnClose.addEventListener('click', function () {
+        modal.style.display = 'none';
+    });
+
+    btnSubmit.addEventListener('click', function () {
+        isConfirmed = true;
+        modal.style.display = 'none';
+        form.submit();
+    });
+});
+</script>
 </body>
 
 
