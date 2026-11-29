@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th10 25, 2026 lúc 04:40 PM
+-- Thời gian đã tạo: Th10 29, 2026 lúc 03:39 PM
 -- Phiên bản máy phục vụ: 10.4.32-MariaDB
 -- Phiên bản PHP: 8.0.30
 
@@ -235,7 +235,7 @@ INSERT INTO `phong` (`id`, `loaiphong_id`, `tenphong`, `chuthich`, `hinhanh`, `u
 (2, 9, 'Bungalow Hiên Trà', 'Thiết kế mái vòm gỗ kết hợp hiên trà rộng rãi, trang bị sẵn bộ ấm chén và bàn ghế mây tre thư giãn.', 'Ae1lZ_XOm2L_1.jpg', 1, 5, 1100000, 'bungalow-hien-tra', 1, NULL, '2023-12-20 21:09:41'),
 (5, 6, 'Căn Gia Đình Bếp Ấm', 'Căn rộng rãi gồm 2 giường đôi lớn, khu vực bếp tự nấu đầy đủ dụng cụ và bàn ăn quây quần cho gia đình 4-6 người.', 'N5BCR_lf1fM_suites2.png', 1, 4, 1600000, 'can-gia-dinh-bep-am', 0, '2020-11-20 11:30:26', '2021-01-06 00:16:30'),
 (7, 8, 'Nhà Gỗ Thông Reo', 'Nhà gỗ thông tự nhiên ấm cúng, cửa sổ lớn đón gió rừng, đầy đủ tiện nghi cơ bản và góc pha trà sáng yên tĩnh.', 'bedna_xDgpz_twin.jpg', 1, 5, 650000, 'nha-go-thong-reo', 0, '2020-11-20 12:47:31', '2021-01-06 00:17:52'),
-(10, 10, 'Villa Đồi Thông Nguyên Căn', 'Villa nguyên căn biệt lập cao cấp nhất tại Dookki Homestay, gồm 3 phòng ngủ, phòng khách kính, bếp riêng và sân đốt lửa trại.', 'dVT5L_EXFFL_1.jpg', 1, 2, 3200000, 'villa-doi-thong-nguyen-can', 0, '2020-11-20 13:12:50', '2021-01-06 00:16:55'),
+(10, 10, 'Villa Đồi Thông Nguyên Căn', 'Villa nguyên căn biệt lập cao cấp nhất tại Dookki Homestay, gồm 3 phòng ngủ, phòng khách kính, bếp riêng và sân đốt lửa trại.', 'dVT5L_EXFFL_1.jpg', 1, 2, 8200000, 'villa-doi-thong-nguyen-can', 0, '2020-11-20 13:12:50', '2026-11-25 08:53:10'),
 (20, 8, 'Nhà Gỗ Ban Công Nắng', 'Không gian gỗ mộc mạc kết hợp ban công riêng hướng vườn, thích hợp để đọc sách, thưởng cà phê và nghỉ dưỡng cuối tuần.', 'e8lv1_kEa9z_triple.jpg', 1, 6, 750000, 'nha-go-ban-cong-nang', 0, '2020-12-22 11:45:11', '2021-01-06 00:18:54'),
 (21, 9, 'Bungalow Kính Săn Mây', 'Mặt tiền kính tràn viền mở trọn tầm nhìn ra thung lũng, lý tưởng để đón bình minh và săn mây ngay từ giường ngủ.', 'cq6py_cmgmc_1.jpg', 1, 3, 1350000, 'bungalow-kinh-san-may', 3, '2020-12-22 11:45:47', '2021-01-06 00:50:38'),
 (22, 6, 'Căn Tập Thể Sân BBQ', 'Không gian sinh hoạt chung thoáng rộng cho nhóm bạn, đi kèm khoảng sân riêng tổ chức tiệc nướng BBQ ngoài trời.', 'YqaTJ_FQdzG_triple2.jpg', 1, 3, 1800000, 'can-tap-the-san-bbq', 0, '2021-01-01 11:52:12', '2021-01-06 00:19:41'),

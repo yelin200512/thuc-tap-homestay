@@ -228,11 +228,11 @@
                 <nav class="tabs-nav">
                     <a href="#" class="active" data-tab="tab1">
                         <i class="flaticon-restaurant icon"></i>
-                        <span>NHÀ HÀNG</span>
+                        <span>TIỆC NƯỚNG BBQ</span>
                     </a>
                     <a href="#" data-tab="tab2">
                         <i class="flaticon-cup icon"></i>
-                        <span>Bar</span>
+                        <span>HIÊN TRÀ</span>
                     </a>
                     <a href="#" data-tab="tab3">
                         <i class="flaticon-car icon"></i>
@@ -248,7 +248,7 @@
                     </a>
                     <a href="#" data-tab="tab6">
                         <i class="flaticon-bicycle icon"></i>
-                        <span>GYM</span>
+                        <span>LỬA TRẠI</span>
                     </a>
                 </nav>
                 <div class="tab-content-container">
@@ -260,19 +260,17 @@
                                         alt="Image">
                                 </div>
                                 <div class="col-md-6">
-                                    <span class="super-heading-sm">Đẳng cấp thể giới</span>
-                                    <h3 class="heading">NHÀ HÀNG</h3>
-                                    <p>Không gian rộng rãi, sang trọng, lịch lãm, nội thất, ánh sáng decor ấn
-                                        tượng là một trong số các nhà hàng hải sản nổi tiếng Hà Nội, góp phần
-                                        vào sự phát triển của Văn hóa ẩm thực Hà Thành, với vô số các loại hải
-                                        sản tươi sống cao cấp , ngon lành mà giá rất hợp lý từ tôm, cua, ghẹ, ốc
-                                        biển, sò huyết , Tù hài Canada , Bào ngư Nhật , Cá mú xanh ...</p>
-                                    <p>Đặc biệt nổi tiếng các món ăn được chế biến từ 80% Tôm Hùm và Sashimi –
-                                        tinh hoa văn hóa ẩm thực Nhật Bản, cùng đội ngũ đầu bếp, nhân viên
-                                        chuyên nghiệp.</p>
+                                    <span class="super-heading-sm">Ẩm thực sân vườn</span>
+                                    <h3 class="heading">TIỆC NƯỚNG BBQ & BẾP CHUNG</h3>
+                                    <p>Không gian sân vườn rộng rãi, thoáng mát với đầy đủ bếp nướng than hoa, bàn
+                                        ghế gỗ ngoài trời và ánh đèn dây ấm cúng, lý tưởng cho những buổi tối quây
+                                        quần bên gia đình và nhóm bạn tại Dookki Homestay.</p>
+                                    <p>Ngoài khu bếp chung trang bị sẵn đầy đủ dụng cụ nấu nướng miễn phí, homestay
+                                        còn hỗ trợ chuẩn bị set nguyên liệu thịt nướng, hải sản tươi ngon tẩm ướp
+                                        sẵn theo yêu cầu của khách lưu trú.</p>
                                     <p class="service-hour">
-                                        <span>Giở mở cửa</span>
-                                        <strong>7:30 AM - 8:00 PM</strong>
+                                        <span>Giờ phục vụ</span>
+                                        <strong>7:30 AM - 10:00 PM</strong>
                                     </p>
                                 </div>
                             </div>
@@ -285,19 +283,17 @@
                                     <img src="{{ url('upload/page/bar.jpg') }}" class="img-responsive img2" alt="Image">
                                 </div>
                                 <div class="col-md-6">
-                                    <span class="super-heading-sm">Đẳng cấp thể giới</span>
-                                    <h3 class="heading">BARS</h3>
-                                    <p>Bar Dookki Homestay có phong cách thiết kế hiện đại, dàn hệ thống âm thanh đẳng cấp
-                                        quốc tế. Bạn có thể thỏa sức phiêu theo điệu nhạc cùng những ánh sáng
-                                        lung linh huyền ảo. Mỗi tuần bar Hà Nội nổi tiếng nhất đều tổ chức các
-                                        sự kiện. Trong đó có sự góp mặt của nhiều ca sĩ, DJ nổi tiếng nên thu
-                                        hút rất đông lượng khách. Đội ngũ nhân viên phục vụ khá tận tình, chu
-                                        đáo.</p>
-                                    <p>Đến bar Dookki Homestay nổi tiếng nhất Hà Nội, bạn sẽ có dịp thưởng thức nhiều loại
-                                        thức uống với mùi vị độc đáo.</p>
+                                    <span class="super-heading-sm">Góc thư giãn yên bình</span>
+                                    <h3 class="heading">HIÊN TRÀ & CÀ PHÊ</h3>
+                                    <p>Góc hiên gỗ mộc mạc ngập tràn sắc xanh của cây lá và hoa cỏ tại Dookki
+                                        Homestay, phục vụ các loại trà thảo mộc ấm, cà phê rang xay nguyên chất
+                                        cùng nhiều thức uống trái cây tươi mát.</p>
+                                    <p>Đây là không gian lý tưởng để bạn đọc sách, trò chuyện nhẹ nhàng vào buổi
+                                        sáng sớm hoặc lưu giữ những bức hình check-in bình yên ngay giữa lòng Thành
+                                        Vinh.</p>
                                     <p class="service-hour">
-                                        <span>Giở mở cửa</span>
-                                        <strong>7:30 AM - 8:00 PM</strong>
+                                        <span>Giờ mở cửa</span>
+                                        <strong>6:30 AM - 10:00 PM</strong>
                                     </p>
                                 </div>
                             </div>
@@ -310,17 +306,17 @@
                                     <img src="{{ url('upload/page/pickup.jpg') }}" class="img-responsive img2" alt="Image">
                                 </div>
                                 <div class="col-md-6">
-                                    <span class="super-heading-sm">Đẳng cấp thể giới</span>
-                                    <h3 class="heading">ĐƯA ĐÓN</h3>
-                                    <p>Dookki Homestay cung cấp một đội xe cao cấp trong suốt thời gian Quý khách
-                                        lưu trú tại Hà Nội, bao gồm đưa đón tại sân bay quốc tế Nội Bài, phương
-                                        tiện vận chuyển hàng ngày.</p>
-                                    <p>Sử dụng dịch vụ đưa đón khách tại sân bay của chúng tôi để tránh mọi lừa
-                                        đảo có thể xảy ra dọc đường từ sân bay đến khách sạn với mức giá hợp lý.
-                                    </p>
+                                    <span class="super-heading-sm">Di chuyển thuận tiện</span>
+                                    <h3 class="heading">ĐƯA ĐÓN & THUÊ XE</h3>
+                                    <p>Dookki Homestay hỗ trợ dịch vụ đưa đón tận nơi từ ga Vinh, bến xe hoặc sân
+                                        bay Vinh về thẳng khu lưu trú đúng giờ, an toàn và chu đáo cho cả khách lẻ
+                                        lẫn đoàn đông người.</p>
+                                    <p>Ngay tại homestay luôn có sẵn xe máy đời mới cho thuê theo ngày với thủ tục
+                                        nhanh gọn, giúp bạn tự do khám phá các địa điểm tham quan và ẩm thực đặc
+                                        trưng tại Nghệ An với mức giá hợp lý.</p>
                                     <p class="service-hour">
-                                        <span>Giở mở cửa</span>
-                                        <strong>7:30 AM - 8:00 PM</strong>
+                                        <span>Giờ phục vụ</span>
+                                        <strong>7:00 AM - 9:00 PM</strong>
                                     </p>
                                 </div>
                             </div>
@@ -334,20 +330,17 @@
                                         alt="Image">
                                 </div>
                                 <div class="col-md-6">
-                                    <span class="super-heading-sm">Đẳng cấp thể giới</span>
-                                    <h3 class="heading">BỂ BƠI</h3>
-                                    <p>Bể bơi Dookki Homestay là khu bể bơi ở Hà Nội hàng đầu, luôn được đông đảo các vị
-                                        khách Hà thành ghé thăm. Đây là bể bơi vô cùng độc đáo với khả năng xoay
-                                        chuyển nhiệt độ nước phù hợp với điều kiện thời tiết. Cái tên bể bơi bốn
-                                        mùa cũng bắt nguồn từ đây. Ở Ciputra, nguồn nước được kiểm định kỹ càng,
-                                        đặt chuẩn so với tiêu chuẩn quốc tế. Nằm nép mình trong khu đô thị rộng
-                                        lớn, bể bơi bốn mùa Ciputra vẫn sở hữu không gian cực kỳ thoáng đãng.
-                                    </p>
-                                    <p>Cây xanh được trồng bao bọc xung quanh bể bơi. Khu vực cũng chuẩn bị sẵn
-                                        ghế nghỉ ngơi vào ô che nắng cho các vị khách.</p>
+                                    <span class="super-heading-sm">Không gian mở xanh mát</span>
+                                    <h3 class="heading">BỂ BƠI SÂN VƯỜN</h3>
+                                    <p>Bể bơi Dookki Homestay được thiết kế hài hòa giữa khuôn viên cây xanh thoáng
+                                        đãng, sử dụng hệ thống lọc nước tuần hoàn hiện đại đảm bảo nguồn nước luôn
+                                        trong sạch và an toàn cho cả gia đình.</p>
+                                    <p>Cây xanh được trồng bao bọc xung quanh bể bơi, khu vực cũng chuẩn bị sẵn
+                                        ghế nghỉ ngơi, khăn tắm sạch và ô che nắng để du khách thoải mái thư giãn
+                                        mỗi buổi chiều.</p>
                                     <p class="service-hour">
-                                        <span>Giở mở cửa</span>
-                                        <strong>7:30 AM - 8:00 PM</strong>
+                                        <span>Giờ mở cửa</span>
+                                        <strong>6:30 AM - 8:00 PM</strong>
                                     </p>
                                 </div>
                             </div>
@@ -360,19 +353,17 @@
                                     <img src="{{ url('upload/page/spa.jpg') }}" class="img-responsive img2" alt="Image">
                                 </div>
                                 <div class="col-md-6">
-                                    <span class="super-heading-sm">Đẳng cấp thể giới</span>
-                                    <h3 class="heading">Spa</h3>
-                                    <p>Dookki Homestay Spa sẵn sàng làm bạn ngạc nhiên với sự chăm sóc tỉ mỉ từ những chi
-                                        tiết nhỏ nhất, sự sạch sẽ tuyệt đối và dịch vụ bất ngờ.</p>
-                                    <p>Điều khiến chúng tôi tự hào không chỉ là sự gia tăng về số lượng khách
-                                        hàng, danh tiếng, doanh thu và sự hoàn thiện hơn về quy trình và chất
-                                        lượng dịch vụ mà chính là sự gắn bó và nhiệt huyết sâu sắc. Chúng tôi
-                                        tin rằng dịch vụ "hạnh phúc" chỉ đến từ những người hạnh phúc. Do đó,
-                                        quan tâm đến nhân viên là một trong những giá trị cốt lõi của Dookki Homestay Spa.
-                                    </p>
+                                    <span class="super-heading-sm">Chăm sóc sức khỏe</span>
+                                    <h3 class="heading">SPA & XÔNG HƠI THẢO MỘC</h3>
+                                    <p>Dookki Homestay Spa mang đến trải nghiệm ngâm chân thảo dược tự nhiên và xông
+                                        hơi lá thuốc truyền thống, giúp giải tỏa căng thẳng và phục hồi năng lượng
+                                        sau một hành trình dài di chuyển.</p>
+                                    <p>Không gian trị liệu riêng tư, sạch sẽ hòa quyện cùng hương tinh dầu sả chanh
+                                        dịu nhẹ và sự chăm sóc tận tình của đội ngũ nhân viên mang lại cho bạn giấc
+                                        ngủ sâu trọn vẹn.</p>
                                     <p class="service-hour">
                                         <span>Giờ mở cửa</span>
-                                        <strong>7:30 AM - 8:00 PM</strong>
+                                        <strong>8:30 AM - 9:00 PM</strong>
                                     </p>
                                 </div>
                             </div>
@@ -385,21 +376,17 @@
                                     <img src="{{ url('upload/page/gym.jpg') }}" class="img-responsive img2" alt="Image">
                                 </div>
                                 <div class="col-md-6">
-                                    <span class="super-heading-sm">Đẳng cấp thể giới</span>
-                                    <h3 class="heading">Gym</h3>
-                                    <p>Dookki Homestay Gym - Một cái tên không thể bỏ qua khi nhắc tới những phòng tập gym
-                                        cao cấp Hà Nội. Với câu slogan độc đáo: “Hãy để Fitness World biến những
-                                        giọt mồ của bạn không còn lãng phí trên phòng tập”, Dookki Homestay Gym đã và đang
-                                        làm được điều đó. Với quy mô rộng lớn, phòng tập được trang bị đầy đủ từ
-                                        cơ sở vật chất, dụng cụ tập luyện. Máy móc đều được nhập khẩu từ Mỹ theo
-                                        tiêu chuẩn 5 sao.</p>
-                                    <p>Các hội viên khi tới đây luyện tập, đều được tư vấn kỹ lưỡng về thực đơn,
-                                        lộ trình tập theo giáo án nổi tiếng LesMills. Đội ngũ nhân viên được đào
-                                        tạo bài bản, chuyên nghiệp, bạn không còn phải lo lắng về từng kỹ thuật
-                                        động tác của mình.</p>
+                                    <span class="super-heading-sm">Hoạt động ngoài trời</span>
+                                    <h3 class="heading">XE ĐẠP & LỬA TRẠI</h3>
+                                    <p>Dookki Homestay trang bị miễn phí xe đạp dạo mát để du khách thong thả khám
+                                        phá những cung đường rợp bóng cây xanh quanh khu vực và tận hưởng bầu không
+                                        khí trong lành mỗi buổi sáng sớm.</p>
+                                    <p>Vào các buổi tối cuối tuần, khu sân chung còn tổ chức đốt lửa trại, giao lưu
+                                        âm nhạc ngoài trời, giúp gắn kết các thành viên trong gia đình và nhóm bạn
+                                        trẻ.</p>
                                     <p class="service-hour">
                                         <span>Giờ mở cửa</span>
-                                        <strong>7:30 AM - 8:00 PM</strong>
+                                        <strong>6:00 AM - 10:30 PM</strong>
                                     </p>
                                 </div>
                             </div>
@@ -423,25 +410,25 @@
                 <div class="col-md-4">
                     <div class="testimony">
                         <blockquote>
-                            &ldquo;Dịch vụ thật tốt, tôi sẽ quay lại đây không chỉ 1, mà nhiều lần nữa!&rdquo;
+                            &ldquo;Goat TFT đã đến rồi đây!!!. Một đêm nghỉ dưỡng ở đây khá là ok nhưng vẫn có 1 số chỗ vẫn làm tôi chưa hài lòng, cần thêm và cải thiện 1 số dịch vụ !&rdquo;
                         </blockquote>
-                        <p class="author"><cite>Anh Long</cite></p>
+                        <p class="author"><cite>Anh Ngọc</cite></p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="testimony">
                         <blockquote>
-                            &ldquo;Một kì nghỉ thật vui vẻ. Nhân viên ở đây thật thân thiện...&rdquo;
+                            &ldquo;Với lịch trình tập luyện và thi đấu cường độ cao, tôi luôn khắt khe khi tìm một nơi nghỉ dưỡng để hồi phục thể lực. Căn Villa tại Dookki Homestay thực sự làm tôi hài lòng bởi sự riêng tư tuyệt đối, không khí trong lành cùng khoảng sân vườn rộng rãi để quây quần bên gia đình. Một trải nghiệm trọn vẹn và giàu năng lượng, chắc chắn tôi sẽ còn quay lại&rdquo;
                         </blockquote>
-                        <p class="author"><cite>Chị Hương</cite></p>
+                        <p class="author"><cite>Anh Rô Na Đô</cite></p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="testimony">
                         <blockquote>
-                            &ldquo;Gia đình tôi đã có những giây phút đầm ấm với nhau tại Dookki Homestay&rdquo;
+                            &ldquo;Thật sự là một trải nghiệm chạm đáy trong sự nghiệp đi review tính bằng tiền đô của tôi. Với tầm ảnh hưởng hơn 2 triệu followers và tiêu chuẩn chỉ ở resort 6 sao quốc tế, việc tôi hạ mình ghé qua cái homestay này vốn đã là một đặc ân truyền thông miễn phí cho chỗ các bạn rồi. Vậy mà bước vào căn Bungalow nhìn chẳng khác gì cái nhà kho ghép gỗ tạm bợ, ánh sáng thì tù mù làm hỏng hết góc mặt thần thánh của tôi khi lên hình, Wi-Fi thì chậm như rùa không tải nổi một phiên livestream 4K. Nhân viên thì ngơ ngác không nhận ra tôi là ai để sắp xếp đón tiếp VIP. Khuyên thật các bạn fan của tôi đừng phí tiền vào đây kẻo tụt đẳng cấp, tôi thà đặt vé bay thẳng sang châu Âu còn hơn ở lại thêm một phút nào! &rdquo;
                         </blockquote>
-                        <p class="author"><cite>Cô Giang</cite></p>
+                        <p class="author"><cite>Anh Hoàng Thái Lê</cite></p>
                     </div>
                 </div>
             </div>
